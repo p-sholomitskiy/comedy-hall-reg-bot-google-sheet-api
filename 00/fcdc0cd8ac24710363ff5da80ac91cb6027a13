@@ -1,0 +1,85 @@
+CLAUDE.md
+  s_9c707320186ec3::t_30b609d6ec18d9 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.70",
+  "base_commit_sha": "00fcdc0cd8ac24710363ff5da80ac91cb6027a13",
+  "prompts": {},
+  "sessions": {
+    "s_9c707320186ec3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "60239359-920d-4e0c-b057-824e8fca3589",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Pavel <pshalamitski@marfa-tech.com>",
+      "usage": [
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 38,
+          "output_tokens": 6347,
+          "cache_read_tokens": 797392,
+          "cache_write_5m_tokens": 0,
+          "cache_write_1h_tokens": 42717,
+          "assistant_messages": 15,
+          "turns": 4,
+          "ai_wall_ms": 26867,
+          "first_ts": "2026-12-04T13:33:33.918Z",
+          "last_ts": "2026-12-04T13:37:06.816Z",
+          "session_total_output_tokens": 6347
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20,
+          "output_tokens": 11465,
+          "cache_read_tokens": 423113,
+          "cache_write_5m_tokens": 113629,
+          "cache_write_1h_tokens": 0,
+          "assistant_messages": 10,
+          "turns": 1,
+          "ai_wall_ms": 42495,
+          "first_ts": "2026-12-04T13:37:06.762Z",
+          "last_ts": "2026-12-04T13:37:53.292Z",
+          "session_total_output_tokens": 11465
+        }
+      ],
+      "tools": [
+        {
+          "tool": "Agent",
+          "model": "claude-opus-5-5",
+          "calls": 1,
+          "result_chars": 1070,
+          "result_input_tokens": 2,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 1726,
+          "call_output_tokens": 1343
+        },
+        {
+          "tool": "Bash",
+          "model": "claude-opus-5-5",
+          "calls": 4,
+          "result_chars": 2976,
+          "result_input_tokens": 8,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 2444,
+          "call_output_tokens": 743
+        },
+        {
+          "tool": "Bash",
+          "model": "claude-sonnet-5-5",
+          "calls": 7,
+          "result_chars": 60043,
+          "result_input_tokens": 8,
+          "result_cache_write_5m_tokens": 36153,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 6303
+        }
+      ],
+      "context_at_start_tokens": 54007,
+      "accepted_lines": 70,
+      "overridden_lines": 0
+    }
+  },
+  "install_id": "f153ab8a-0c7c-41dd-864a-e3d80fda25b4"
+}
