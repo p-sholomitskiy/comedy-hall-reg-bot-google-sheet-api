@@ -269,11 +269,11 @@ export const tableOfferMessage = (tableCost: number | undefined) =>
 
 При первом варианте места распределяются по мере вашего прихода администратором, при втором варианте — в день мероприятия вам отправят схему для выбора стола. 💜`;
 
-export const tableOfferKeyboard = {
+export const tableOfferKeyboard = (tableCost: number | undefined) => ({
   reply_markup: {
     inline_keyboard: [
-      [{ text: 'Столик на четверых', callback_data: 'table_no' }],
-      [{ text: 'Столик на двоих', callback_data: 'table_yes' }],
+      [{ text: '60 рублей', callback_data: 'table_no' }],
+      [{ text: `${tableCost} рублей`, callback_data: 'table_yes' }],
     ],
   },
-};
+});
