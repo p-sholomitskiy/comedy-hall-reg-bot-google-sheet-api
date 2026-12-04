@@ -385,7 +385,7 @@ bot.on('text', async (ctx) => {
           });
           if (canSuggestTable) {
             state.step = 'input_table';
-            return ctx.reply(tableOfferMessage(tableCost), tableOfferKeyboard);
+            return ctx.reply(tableOfferMessage(tableCost), tableOfferKeyboard(tableCost));
           }
         }
         // Проверяем доступность кальяна
@@ -478,7 +478,7 @@ bot.on('text', async (ctx) => {
         });
         if (canSuggestTable) {
           state.step = 'input_table';
-          return ctx.reply(tableOfferMessage(tableCost), tableOfferKeyboard);
+          return ctx.reply(tableOfferMessage(tableCost), tableOfferKeyboard(tableCost));
         }
       }
       // Проверяем доступность кальяна
